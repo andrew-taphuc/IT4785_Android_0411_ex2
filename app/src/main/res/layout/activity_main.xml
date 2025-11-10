@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- EditText nhập số -->
+    <EditText
+        android:id="@+id/etNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="100"
+        android:inputType="number"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- RadioGroup cho các loại số -->
+    <RadioGroup
+        android:id="@+id/rgNumberType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <!-- Cột 1 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbOdd"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Số lẻ"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <RadioButton
+                android:id="@+id/rbEven"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Số chẵn"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <!-- Cột 2 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbPrime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Số nguyên tố"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <RadioButton
+                android:id="@+id/rbSquare"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Số chính phương"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <!-- Cột 3 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbPerfect"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Số hoàn hảo"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <RadioButton
+                android:id="@+id/rbFibonacci"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Số Fibonacci"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </RadioGroup>
+
+    <!-- ListView hiển thị danh sách số -->
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#CCCCCC"
+        android:dividerHeight="1dp" />
+
+    <!-- TextView hiển thị khi không có dữ liệu -->
+    <TextView
+        android:id="@+id/tvNoData"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="Không có số nào thỏa mãn"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:textColor="#666666"
+        android:visibility="gone" />
+
+</LinearLayout>
